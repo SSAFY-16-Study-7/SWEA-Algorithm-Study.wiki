@@ -7,7 +7,7 @@
 </blockquote>
 <hr>
 <h2>📂 스터디 페이지 목차</h2>
-<p>[🗺️ <a href="https://app.notion.com/p/3ab8f5f1d4b180948668c5b83dfb8b0f?pvs=21">로드맵</a>](<a href="https://app.notion.com/p/645883f47583826c8a4b0154c7da4590?pvs=21">https://app.notion.com/p/645883f47583826c8a4b0154c7da4590?pvs=21</a>)</p>
+<p>[🗺️ <a href="https://github.com/SSAFY-16-Study-7/SWEA-Algorithm-Study/wiki/%EB%A1%9C%EB%93%9C%EB%A7%B5">로드맵</a>]</p>
 <p><a href="https://app.notion.com/p/3ae883f475838068991bcc4f8e886007?pvs=21">🧾문제별 풀이 기록</a></p>
 <p><a href="https://app.notion.com/p/3b9883f47583808cbcb8c7522804b895?pvs=21">💡꿀팁 페이지</a></p>
 <hr>
