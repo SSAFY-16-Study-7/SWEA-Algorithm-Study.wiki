@@ -10,7 +10,7 @@
 
 [🧾 문제별 풀이 기록](https://github.com/orgs/SSAFY-16-Study-7/projects/1)
 
-[[💡 꿀팁 페이지]]
+[[💡 꿀팁 모음]]
 
 <hr>
 <h2>📌 스터디 규칙 합의서</h2>
